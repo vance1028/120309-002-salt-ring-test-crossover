@@ -1,0 +1,245 @@
+{
+  "chambers": [
+    {
+      "id": "c1",
+      "unit": "old",
+      "round": "I",
+      "kind": "window",
+      "at": 5,
+      "span": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "c2",
+      "unit": "new",
+      "round": "II",
+      "kind": "scan",
+      "rack": "R",
+      "code": "B5",
+      "at": 12
+    },
+    {
+      "id": "c3",
+      "unit": "new",
+      "round": "II",
+      "kind": "scan",
+      "rack": "L",
+      "code": "B9",
+      "at": 12
+    }
+  ],
+  "assignments": [
+    {
+      "round": "I",
+      "item": "U",
+      "code": "B5",
+      "rack": "L",
+      "at": 4
+    },
+    {
+      "round": "I",
+      "item": "V",
+      "code": "B9",
+      "rack": "R",
+      "at": 4
+    },
+    {
+      "round": "II",
+      "item": "U",
+      "code": "B9",
+      "rack": "R",
+      "at": 11
+    },
+    {
+      "round": "II",
+      "item": "V",
+      "code": "B5",
+      "rack": "L",
+      "at": 11
+    }
+  ],
+  "measurements": [
+    {
+      "round": "I",
+      "code": "B5",
+      "loss": 8
+    },
+    {
+      "round": "I",
+      "code": "B9",
+      "loss": 11
+    },
+    {
+      "round": "II",
+      "code": "B5",
+      "loss": 8
+    },
+    {
+      "round": "II",
+      "code": "B9",
+      "loss": 10
+    }
+  ],
+  "reference": [
+    {
+      "round": "I",
+      "range": [
+        -1,
+        1
+      ]
+    },
+    {
+      "round": "II",
+      "range": [
+        -3,
+        2
+      ]
+    },
+    {
+      "round": "IIr",
+      "range": [
+        -2,
+        2
+      ],
+      "bridge": "ref-I"
+    },
+    {
+      "round": "III",
+      "range": [
+        -1,
+        1
+      ],
+      "bridge": "ref-new"
+    },
+    {
+      "round": "IV",
+      "range": [
+        -1,
+        1
+      ],
+      "bridge": "ref-new"
+    }
+  ],
+  "letters": [
+    {
+      "id": "s",
+      "round": "I",
+      "kind": "data",
+      "at": 10
+    },
+    {
+      "id": "s2",
+      "rounds": [
+        "I",
+        "II"
+      ],
+      "kind": "comparison",
+      "at": 15
+    }
+  ],
+  "appeals": [
+    {
+      "id": "a",
+      "kind": "label-dispute",
+      "round": "II",
+      "at": 16
+    }
+  ],
+  "retained": [
+    {
+      "id": "q1",
+      "item": "U",
+      "sealed": true
+    },
+    {
+      "id": "q2",
+      "item": "V",
+      "sealed": true
+    }
+  ],
+  "periods": [
+    {
+      "round": "I",
+      "reference": "ref-I",
+      "span": [
+        5,
+        9
+      ]
+    },
+    {
+      "round": "II",
+      "reference": "ref-old",
+      "span": [
+        11,
+        14
+      ]
+    },
+    {
+      "round": "IIr",
+      "reference": "ref-I",
+      "span": [
+        18,
+        21
+      ]
+    },
+    {
+      "round": "III",
+      "reference": "ref-new",
+      "span": [
+        18,
+        21
+      ]
+    },
+    {
+      "round": "IV",
+      "reference": "ref-new",
+      "span": [
+        23,
+        26
+      ]
+    }
+  ],
+  "reserve": [
+    {
+      "item": "U",
+      "sample": "U2",
+      "kind": "comparison"
+    },
+    {
+      "item": "V",
+      "sample": "V2",
+      "kind": "comparison"
+    },
+    {
+      "item": "U",
+      "sample": "U3",
+      "kind": "appeal"
+    },
+    {
+      "item": "V",
+      "sample": "V3",
+      "kind": "appeal"
+    }
+  ],
+  "proofs": [
+    {
+      "id": "cal-1",
+      "round": "IIr",
+      "kind": "bridge-confirmed",
+      "reference": "ref-I",
+      "at": 17
+    }
+  ],
+  "incoming": [
+    {
+      "id": "late-2",
+      "kind": "partial-request",
+      "reserve": [
+        "U3"
+      ],
+      "at": 18
+    }
+  ]
+}
